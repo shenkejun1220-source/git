@@ -1,0 +1,20 @@
+# Codex/local assistant metadata
+.agents/
+.codex/
+
+# Working scratch files and generated deliverables
+work/
+outputs/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.log
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
